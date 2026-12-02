@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T07:28:59+01:00",
+  "generatedAt": "2026-12-02T08:36:26+01:00",
   "sourceRange": "30.11 al 6.12.2026",
   "items": [
     {
@@ -79,6 +79,26 @@
       ]
     },
     {
+      "id": "capodichino",
+      "direzione": "pozzuoli",
+      "status": "rosso",
+      "label": "Chiusura tratto \"Capodichino Aeroporto - Secondigliano\" — uscita obbligatoria Capodichino / Aeroporto",
+      "tratto": {
+        "da": "capodichino",
+        "a": "secondigliano"
+      },
+      "source": "llm",
+      "windows": [
+        {
+          "from": "2026-12-05T00:00:00+01:00",
+          "to": "2026-12-05T06:00:00+01:00"
+        }
+      ],
+      "visto": [
+        "anthropic"
+      ]
+    },
+    {
       "id": "arco-felice",
       "direzione": "capodichino",
       "status": "giallo",
@@ -320,7 +340,7 @@
     },
     {
       "id": "italia-90",
-      "direzione": "capodichino",
+      "direzione": "pozzuoli",
       "status": "giallo",
       "label": "Italia 90 — svincolo chiuso",
       "source": "llm",
@@ -336,7 +356,7 @@
     },
     {
       "id": "italia-90",
-      "direzione": "capodichino",
+      "direzione": "pozzuoli",
       "status": "giallo",
       "label": "Italia 90 — svincolo chiuso",
       "source": "llm",
@@ -352,7 +372,7 @@
     },
     {
       "id": "italia-90",
-      "direzione": "capodichino",
+      "direzione": "pozzuoli",
       "status": "giallo",
       "label": "Italia 90 — svincolo chiuso",
       "source": "llm",
@@ -368,7 +388,7 @@
     },
     {
       "id": "italia-90",
-      "direzione": "capodichino",
+      "direzione": "pozzuoli",
       "status": "giallo",
       "label": "Italia 90 — svincolo chiuso",
       "source": "llm",
@@ -384,7 +404,7 @@
     },
     {
       "id": "italia-90",
-      "direzione": "capodichino",
+      "direzione": "pozzuoli",
       "status": "giallo",
       "label": "Italia 90 — svincolo chiuso",
       "source": "llm",
@@ -400,7 +420,7 @@
     },
     {
       "id": "italia-90",
-      "direzione": "pozzuoli",
+      "direzione": "capodichino",
       "status": "giallo",
       "label": "Italia 90 — svincolo chiuso",
       "source": "llm",
@@ -416,7 +436,7 @@
     },
     {
       "id": "italia-90",
-      "direzione": "pozzuoli",
+      "direzione": "capodichino",
       "status": "giallo",
       "label": "Italia 90 — svincolo chiuso",
       "source": "llm",
@@ -432,7 +452,7 @@
     },
     {
       "id": "italia-90",
-      "direzione": "pozzuoli",
+      "direzione": "capodichino",
       "status": "giallo",
       "label": "Italia 90 — svincolo chiuso",
       "source": "llm",
@@ -448,7 +468,7 @@
     },
     {
       "id": "italia-90",
-      "direzione": "pozzuoli",
+      "direzione": "capodichino",
       "status": "giallo",
       "label": "Italia 90 — svincolo chiuso",
       "source": "llm",
@@ -464,7 +484,7 @@
     },
     {
       "id": "italia-90",
-      "direzione": "pozzuoli",
+      "direzione": "capodichino",
       "status": "giallo",
       "label": "Italia 90 — svincolo chiuso",
       "source": "llm",
@@ -544,7 +564,7 @@
     },
     {
       "id": "arenella",
-      "direzione": "capodichino",
+      "direzione": "pozzuoli",
       "status": "giallo",
       "label": "Arenella — ingresso chiuso",
       "source": "llm",
@@ -560,7 +580,7 @@
     },
     {
       "id": "arenella",
-      "direzione": "capodichino",
+      "direzione": "pozzuoli",
       "status": "giallo",
       "label": "Arenella — ingresso chiuso",
       "source": "llm",
@@ -576,7 +596,7 @@
     },
     {
       "id": "arenella",
-      "direzione": "capodichino",
+      "direzione": "pozzuoli",
       "status": "giallo",
       "label": "Arenella — ingresso chiuso",
       "source": "llm",
@@ -592,7 +612,7 @@
     },
     {
       "id": "arenella",
-      "direzione": "pozzuoli",
+      "direzione": "capodichino",
       "status": "giallo",
       "label": "Arenella — ingresso chiuso",
       "source": "llm",
@@ -608,7 +628,7 @@
     },
     {
       "id": "arenella",
-      "direzione": "pozzuoli",
+      "direzione": "capodichino",
       "status": "giallo",
       "label": "Arenella — ingresso chiuso",
       "source": "llm",
@@ -624,7 +644,7 @@
     },
     {
       "id": "arenella",
-      "direzione": "pozzuoli",
+      "direzione": "capodichino",
       "status": "giallo",
       "label": "Arenella — ingresso chiuso",
       "source": "llm",
@@ -653,26 +673,6 @@
       "visto": [
         "anthropic"
       ]
-    },
-    {
-      "id": "capodichino",
-      "direzione": "pozzuoli",
-      "status": "rosso",
-      "label": "Chiusura tratto \"Capodichino Aeroporto - Secondigliano\" — uscita obbligatoria Capodichino / Aeroporto",
-      "tratto": {
-        "da": "capodichino",
-        "a": "secondigliano"
-      },
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-05T00:00:00+01:00",
-          "to": "2026-12-05T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
     }
   ],
   "unparsed": [
@@ -696,7 +696,7 @@
           "to": "2026-12-05T06:00:00+01:00"
         }
       ],
-      "reason": "uscita obbligatoria non indicata in questo blocco"
+      "reason": "manca la riga 'uscita obbligatoria' per risolvere lo svincolo chiuso"
     },
     {
       "text": "Chiusura del tratto Agnano - Cuma in direzione ovest/Pozzuoli.",
@@ -718,7 +718,7 @@
           "to": "2026-12-05T06:00:00+01:00"
         }
       ],
-      "reason": "uscita obbligatoria non indicata in questo blocco"
+      "reason": "manca la riga 'uscita obbligatoria' per risolvere lo svincolo chiuso"
     },
     {
       "text": "Chiusura del tratto Capodichino Aeroporto - Doganella in direzione ovest/Pozzuoli.",
@@ -732,9 +732,9 @@
           "to": "2026-12-03T06:00:00+01:00"
         }
       ],
-      "reason": "uscita obbligatoria non indicata in questo blocco"
+      "reason": "manca la riga 'uscita obbligatoria' per risolvere lo svincolo chiuso"
     }
   ],
   "urgentNotice": null,
-  "sourceHash": "33d89c75694bf60c79bee96f80d953f6e90d239608f0bdfae13c502c003fb566"
+  "sourceHash": "1e61c2d62800979b5d29d6540720dddf5d97184cff9cfa7bad875ef6cea470ae"
 }
