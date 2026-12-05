@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T09:53:07+01:00",
+  "generatedAt": "2026-12-05T04:21:17+01:00",
   "sourceRange": "7.12 al 13.12.2026",
   "items": [
     {
       "id": "arco-felice",
       "direzione": "capodichino",
       "status": "rosso",
-      "label": "Chiusura tratto \"Arco Felice/Agnano\" — uscita obbligatoria Arco Felice",
+      "label": "Chiusura tratto \"Arco Felice/Pozzuoli - Agnano\" — uscita obbligatoria Arco Felice",
       "tratto": {
         "da": "arco-felice",
         "a": "agnano"
@@ -26,7 +26,7 @@
       "id": "arco-felice",
       "direzione": "capodichino",
       "status": "rosso",
-      "label": "Chiusura tratto \"Arco Felice/Agnano\" — uscita obbligatoria Arco Felice",
+      "label": "Chiusura tratto \"Arco Felice/Pozzuoli - Agnano\" — uscita obbligatoria Arco Felice",
       "tratto": {
         "da": "arco-felice",
         "a": "agnano"
@@ -46,7 +46,7 @@
       "id": "arco-felice",
       "direzione": "capodichino",
       "status": "rosso",
-      "label": "Chiusura tratto \"Arco Felice/Agnano\" — uscita obbligatoria Arco Felice",
+      "label": "Chiusura tratto \"Arco Felice/Pozzuoli - Agnano\" — uscita obbligatoria Arco Felice",
       "tratto": {
         "da": "arco-felice",
         "a": "agnano"
@@ -162,7 +162,7 @@
       "id": "agnano",
       "direzione": "pozzuoli",
       "status": "rosso",
-      "label": "Chiusura tratto \"Agnano/Cuma\" — uscita obbligatoria Agnano",
+      "label": "Chiusura tratto \"Agnano - Cuma\" — uscita obbligatoria Agnano",
       "tratto": {
         "da": "agnano",
         "a": "cuma"
@@ -182,7 +182,7 @@
       "id": "agnano",
       "direzione": "pozzuoli",
       "status": "rosso",
-      "label": "Chiusura tratto \"Agnano/Cuma\" — uscita obbligatoria Agnano",
+      "label": "Chiusura tratto \"Agnano - Cuma\" — uscita obbligatoria Agnano",
       "tratto": {
         "da": "agnano",
         "a": "cuma"
@@ -202,7 +202,7 @@
       "id": "agnano",
       "direzione": "pozzuoli",
       "status": "rosso",
-      "label": "Chiusura tratto \"Agnano/Cuma\" — uscita obbligatoria Agnano",
+      "label": "Chiusura tratto \"Agnano - Cuma\" — uscita obbligatoria Agnano",
       "tratto": {
         "da": "agnano",
         "a": "cuma"
@@ -268,7 +268,7 @@
     },
     {
       "id": "italia-90",
-      "direzione": "pozzuoli",
+      "direzione": "capodichino",
       "status": "giallo",
       "label": "Italia 90 — svincolo chiuso",
       "source": "llm",
@@ -284,7 +284,7 @@
     },
     {
       "id": "italia-90",
-      "direzione": "pozzuoli",
+      "direzione": "capodichino",
       "status": "giallo",
       "label": "Italia 90 — svincolo chiuso",
       "source": "llm",
@@ -300,7 +300,7 @@
     },
     {
       "id": "italia-90",
-      "direzione": "pozzuoli",
+      "direzione": "capodichino",
       "status": "giallo",
       "label": "Italia 90 — svincolo chiuso",
       "source": "llm",
@@ -316,7 +316,7 @@
     },
     {
       "id": "italia-90",
-      "direzione": "capodichino",
+      "direzione": "pozzuoli",
       "status": "giallo",
       "label": "Italia 90 — svincolo chiuso",
       "source": "llm",
@@ -332,7 +332,7 @@
     },
     {
       "id": "italia-90",
-      "direzione": "capodichino",
+      "direzione": "pozzuoli",
       "status": "giallo",
       "label": "Italia 90 — svincolo chiuso",
       "source": "llm",
@@ -348,7 +348,7 @@
     },
     {
       "id": "italia-90",
-      "direzione": "capodichino",
+      "direzione": "pozzuoli",
       "status": "giallo",
       "label": "Italia 90 — svincolo chiuso",
       "source": "llm",
@@ -366,7 +366,7 @@
       "id": "capodichino",
       "direzione": "pozzuoli",
       "status": "rosso",
-      "label": "Chiusura tratto \"Capodichino Aeroporto /Doganella\" — uscita obbligatoria Capodichino / Aeroporto",
+      "label": "Chiusura tratto \"Capodichino Aeroporto - Doganella\" — uscita obbligatoria Capodichino / Aeroporto",
       "tratto": {
         "da": "capodichino",
         "a": "doganella"
@@ -401,48 +401,12 @@
     {
       "id": "capodichino",
       "direzione": "pozzuoli",
-      "status": "rosso",
-      "label": "Chiusura tratto \"Capodichino Aeroporto /Secondigliano\" — uscita obbligatoria Capodichino / Aeroporto",
-      "tratto": {
-        "da": "capodichino",
-        "a": "secondigliano"
-      },
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-12T00:00:00+01:00",
-          "to": "2026-12-12T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "capodichino",
-      "direzione": "pozzuoli",
       "status": "giallo",
       "label": "Capodichino / Aeroporto — ingresso chiuso",
       "source": "llm",
       "windows": [
         {
           "from": "2026-12-11T00:00:00+01:00",
-          "to": "2026-12-11T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "secondigliano",
-      "direzione": "pozzuoli",
-      "status": "giallo",
-      "label": "Secondigliano — uscita chiusa",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-10T23:00:00+01:00",
           "to": "2026-12-11T06:00:00+01:00"
         }
       ],
@@ -458,7 +422,7 @@
       "source": "llm",
       "windows": [
         {
-          "from": "2026-12-09T23:00:00+01:00",
+          "from": "2026-12-10T00:00:00+01:00",
           "to": "2026-12-10T06:00:00+01:00"
         }
       ],
@@ -474,7 +438,7 @@
       "source": "llm",
       "windows": [
         {
-          "from": "2026-12-10T23:00:00+01:00",
+          "from": "2026-12-11T00:00:00+01:00",
           "to": "2026-12-11T06:00:00+01:00"
         }
       ],
@@ -499,22 +463,6 @@
       ]
     },
     {
-      "id": "camaldoli",
-      "direzione": "pozzuoli",
-      "status": "giallo",
-      "label": "Camaldoli — ingresso chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-10T23:00:00+01:00",
-          "to": "2026-12-11T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
       "id": "capodimonte",
       "direzione": "pozzuoli",
       "status": "giallo",
@@ -522,7 +470,7 @@
       "source": "llm",
       "windows": [
         {
-          "from": "2026-12-09T23:00:00+01:00",
+          "from": "2026-12-10T00:00:00+01:00",
           "to": "2026-12-10T06:00:00+01:00"
         }
       ],
@@ -538,7 +486,7 @@
       "source": "llm",
       "windows": [
         {
-          "from": "2026-12-09T23:00:00+01:00",
+          "from": "2026-12-10T00:00:00+01:00",
           "to": "2026-12-10T06:00:00+01:00"
         }
       ],
@@ -554,7 +502,7 @@
       "source": "llm",
       "windows": [
         {
-          "from": "2026-12-10T23:00:00+01:00",
+          "from": "2026-12-11T00:00:00+01:00",
           "to": "2026-12-11T06:00:00+01:00"
         }
       ],
@@ -567,6 +515,58 @@
       "direzione": "capodichino",
       "status": "giallo",
       "label": "Capodimonte — ingresso chiuso",
+      "source": "llm",
+      "windows": [
+        {
+          "from": "2026-12-11T23:00:00+01:00",
+          "to": "2026-12-12T06:00:00+01:00"
+        }
+      ],
+      "visto": [
+        "anthropic"
+      ]
+    },
+    {
+      "id": "secondigliano",
+      "direzione": "pozzuoli",
+      "status": "giallo",
+      "label": "Secondigliano — uscita chiusa",
+      "source": "llm",
+      "windows": [
+        {
+          "from": "2026-12-11T00:00:00+01:00",
+          "to": "2026-12-11T06:00:00+01:00"
+        }
+      ],
+      "visto": [
+        "anthropic"
+      ]
+    },
+    {
+      "id": "camaldoli",
+      "direzione": "pozzuoli",
+      "status": "giallo",
+      "label": "Camaldoli — ingresso chiuso",
+      "source": "llm",
+      "windows": [
+        {
+          "from": "2026-12-11T00:00:00+01:00",
+          "to": "2026-12-11T06:00:00+01:00"
+        }
+      ],
+      "visto": [
+        "anthropic"
+      ]
+    },
+    {
+      "id": "capodichino",
+      "direzione": "pozzuoli",
+      "status": "rosso",
+      "label": "Chiusura tratto \"Capodichino Aeroporto - Secondigliano\" — uscita obbligatoria Capodichino / Aeroporto",
+      "tratto": {
+        "da": "capodichino",
+        "a": "secondigliano"
+      },
       "source": "llm",
       "windows": [
         {
@@ -581,5 +581,5 @@
   ],
   "unparsed": [],
   "urgentNotice": null,
-  "sourceHash": "8c1bf1c4eb79c2602379c7c91688712d69953e84fe064aa9db45258fe7285f5c"
+  "sourceHash": "3c2636effe49e7d9de73beabef2a2dd73772d3b645302bf7b171d47b6ac7976a"
 }
