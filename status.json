@@ -1,7 +1,23 @@
 {
-  "generatedAt": "2026-12-13T19:50:55+01:00",
+  "generatedAt": "2026-12-16T05:41:19+01:00",
   "sourceRange": "14.12 al 20.12.2026",
   "items": [
+    {
+      "id": "capodimonte",
+      "direzione": "capodichino",
+      "status": "giallo",
+      "label": "Capodimonte — ingresso chiuso",
+      "source": "llm",
+      "windows": [
+        {
+          "from": "2026-12-19T00:00:00+01:00",
+          "to": "2026-12-19T06:00:00+01:00"
+        }
+      ],
+      "visto": [
+        "anthropic"
+      ]
+    },
     {
       "id": "arco-felice",
       "direzione": "capodichino",
@@ -977,5 +993,5 @@
   ],
   "unparsed": [],
   "urgentNotice": null,
-  "sourceHash": "4fe50820cca9eccd73bcb55320132cfbaa769de248f5250eb31c2621ef13ea35"
+  "sourceHash": "c980dab8f07a70680e19004cabef2eef784f57d44b695d67a37b75863494b8e1"
 }
