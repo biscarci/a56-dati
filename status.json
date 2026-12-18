@@ -1,17 +1,21 @@
 {
-  "generatedAt": "2026-12-16T20:48:37+01:00",
-  "sourceRange": "14.12 al 20.12.2026",
+  "generatedAt": "2026-12-18T21:18:16+01:00",
+  "sourceRange": "04.01 al 09.01.2027",
   "items": [
     {
-      "id": "capodimonte",
+      "id": "arco-felice",
       "direzione": "capodichino",
-      "status": "giallo",
-      "label": "Capodimonte — ingresso chiuso",
+      "status": "rosso",
+      "label": "Chiusura tratto \"Arco Felice/Agnano\" — uscita obbligatoria Arco Felice",
+      "tratto": {
+        "da": "arco-felice",
+        "a": "agnano"
+      },
       "source": "llm",
       "windows": [
         {
-          "from": "2026-12-19T00:00:00+01:00",
-          "to": "2026-12-19T06:00:00+01:00"
+          "from": "2027-01-07T23:00:00+01:00",
+          "to": "2027-01-08T06:00:00+01:00"
         }
       ],
       "visto": [
@@ -30,88 +34,8 @@
       "source": "llm",
       "windows": [
         {
-          "from": "2026-12-14T23:00:00+01:00",
-          "to": "2026-12-15T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "arco-felice",
-      "direzione": "capodichino",
-      "status": "rosso",
-      "label": "Chiusura tratto \"Arco Felice/Agnano\" — uscita obbligatoria Arco Felice",
-      "tratto": {
-        "da": "arco-felice",
-        "a": "agnano"
-      },
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-15T23:00:00+01:00",
-          "to": "2026-12-16T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "arco-felice",
-      "direzione": "capodichino",
-      "status": "rosso",
-      "label": "Chiusura tratto \"Arco Felice/Agnano\" — uscita obbligatoria Arco Felice",
-      "tratto": {
-        "da": "arco-felice",
-        "a": "agnano"
-      },
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-16T23:00:00+01:00",
-          "to": "2026-12-17T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "arco-felice",
-      "direzione": "capodichino",
-      "status": "rosso",
-      "label": "Chiusura tratto \"Arco Felice/Agnano\" — uscita obbligatoria Arco Felice",
-      "tratto": {
-        "da": "arco-felice",
-        "a": "agnano"
-      },
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-17T23:00:00+01:00",
-          "to": "2026-12-18T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "arco-felice",
-      "direzione": "capodichino",
-      "status": "rosso",
-      "label": "Chiusura tratto \"Arco Felice/Agnano\" — uscita obbligatoria Arco Felice",
-      "tratto": {
-        "da": "arco-felice",
-        "a": "agnano"
-      },
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-19T00:00:00+01:00",
-          "to": "2026-12-19T06:00:00+01:00"
+          "from": "2027-01-09T00:00:00+01:00",
+          "to": "2027-01-09T06:00:00+01:00"
         }
       ],
       "visto": [
@@ -126,8 +50,8 @@
       "source": "llm",
       "windows": [
         {
-          "from": "2026-12-14T23:00:00+01:00",
-          "to": "2026-12-15T06:00:00+01:00"
+          "from": "2027-01-07T23:00:00+01:00",
+          "to": "2027-01-08T06:00:00+01:00"
         }
       ],
       "visto": [
@@ -142,56 +66,8 @@
       "source": "llm",
       "windows": [
         {
-          "from": "2026-12-15T23:00:00+01:00",
-          "to": "2026-12-16T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "arco-felice",
-      "direzione": "capodichino",
-      "status": "giallo",
-      "label": "Arco Felice — ingresso chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-16T23:00:00+01:00",
-          "to": "2026-12-17T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "arco-felice",
-      "direzione": "capodichino",
-      "status": "giallo",
-      "label": "Arco Felice — ingresso chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-17T23:00:00+01:00",
-          "to": "2026-12-18T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "arco-felice",
-      "direzione": "capodichino",
-      "status": "giallo",
-      "label": "Arco Felice — ingresso chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-19T00:00:00+01:00",
-          "to": "2026-12-19T06:00:00+01:00"
+          "from": "2027-01-09T00:00:00+01:00",
+          "to": "2027-01-09T06:00:00+01:00"
         }
       ],
       "visto": [
@@ -206,8 +82,8 @@
       "source": "llm",
       "windows": [
         {
-          "from": "2026-12-14T23:00:00+01:00",
-          "to": "2026-12-15T06:00:00+01:00"
+          "from": "2027-01-07T23:00:00+01:00",
+          "to": "2027-01-08T06:00:00+01:00"
         }
       ],
       "visto": [
@@ -222,56 +98,8 @@
       "source": "llm",
       "windows": [
         {
-          "from": "2026-12-15T23:00:00+01:00",
-          "to": "2026-12-16T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "via-campana",
-      "direzione": "capodichino",
-      "status": "giallo",
-      "label": "Via Campana — ingresso chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-16T23:00:00+01:00",
-          "to": "2026-12-17T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "via-campana",
-      "direzione": "capodichino",
-      "status": "giallo",
-      "label": "Via Campana — ingresso chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-17T23:00:00+01:00",
-          "to": "2026-12-18T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "via-campana",
-      "direzione": "capodichino",
-      "status": "giallo",
-      "label": "Via Campana — ingresso chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-19T00:00:00+01:00",
-          "to": "2026-12-19T06:00:00+01:00"
+          "from": "2027-01-09T00:00:00+01:00",
+          "to": "2027-01-09T06:00:00+01:00"
         }
       ],
       "visto": [
@@ -290,8 +118,8 @@
       "source": "llm",
       "windows": [
         {
-          "from": "2026-12-14T23:00:00+01:00",
-          "to": "2026-12-15T06:00:00+01:00"
+          "from": "2027-01-07T23:00:00+01:00",
+          "to": "2027-01-08T06:00:00+01:00"
         }
       ],
       "visto": [
@@ -310,68 +138,8 @@
       "source": "llm",
       "windows": [
         {
-          "from": "2026-12-15T23:00:00+01:00",
-          "to": "2026-12-16T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "agnano",
-      "direzione": "pozzuoli",
-      "status": "rosso",
-      "label": "Chiusura tratto \"Agnano/Cuma\" — uscita obbligatoria Agnano",
-      "tratto": {
-        "da": "agnano",
-        "a": "cuma"
-      },
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-16T23:00:00+01:00",
-          "to": "2026-12-17T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "agnano",
-      "direzione": "pozzuoli",
-      "status": "rosso",
-      "label": "Chiusura tratto \"Agnano/Cuma\" — uscita obbligatoria Agnano",
-      "tratto": {
-        "da": "agnano",
-        "a": "cuma"
-      },
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-17T23:00:00+01:00",
-          "to": "2026-12-18T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "agnano",
-      "direzione": "pozzuoli",
-      "status": "rosso",
-      "label": "Chiusura tratto \"Agnano/Cuma\" — uscita obbligatoria Agnano",
-      "tratto": {
-        "da": "agnano",
-        "a": "cuma"
-      },
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-19T00:00:00+01:00",
-          "to": "2026-12-19T06:00:00+01:00"
+          "from": "2027-01-09T00:00:00+01:00",
+          "to": "2027-01-09T06:00:00+01:00"
         }
       ],
       "visto": [
@@ -386,8 +154,8 @@
       "source": "llm",
       "windows": [
         {
-          "from": "2026-12-14T23:00:00+01:00",
-          "to": "2026-12-15T06:00:00+01:00"
+          "from": "2027-01-07T23:00:00+01:00",
+          "to": "2027-01-08T06:00:00+01:00"
         }
       ],
       "visto": [
@@ -402,56 +170,8 @@
       "source": "llm",
       "windows": [
         {
-          "from": "2026-12-15T23:00:00+01:00",
-          "to": "2026-12-16T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "agnano",
-      "direzione": "pozzuoli",
-      "status": "giallo",
-      "label": "Agnano — ingresso chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-16T23:00:00+01:00",
-          "to": "2026-12-17T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "agnano",
-      "direzione": "pozzuoli",
-      "status": "giallo",
-      "label": "Agnano — ingresso chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-17T23:00:00+01:00",
-          "to": "2026-12-18T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "agnano",
-      "direzione": "pozzuoli",
-      "status": "giallo",
-      "label": "Agnano — ingresso chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-19T00:00:00+01:00",
-          "to": "2026-12-19T06:00:00+01:00"
+          "from": "2027-01-09T00:00:00+01:00",
+          "to": "2027-01-09T06:00:00+01:00"
         }
       ],
       "visto": [
@@ -466,8 +186,8 @@
       "source": "llm",
       "windows": [
         {
-          "from": "2026-12-14T23:00:00+01:00",
-          "to": "2026-12-15T06:00:00+01:00"
+          "from": "2027-01-07T23:00:00+01:00",
+          "to": "2027-01-08T06:00:00+01:00"
         }
       ],
       "visto": [
@@ -482,56 +202,8 @@
       "source": "llm",
       "windows": [
         {
-          "from": "2026-12-15T23:00:00+01:00",
-          "to": "2026-12-16T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "italia-90",
-      "direzione": "pozzuoli",
-      "status": "giallo",
-      "label": "Italia 90 — svincolo chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-16T23:00:00+01:00",
-          "to": "2026-12-17T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "italia-90",
-      "direzione": "pozzuoli",
-      "status": "giallo",
-      "label": "Italia 90 — svincolo chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-17T23:00:00+01:00",
-          "to": "2026-12-18T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "italia-90",
-      "direzione": "pozzuoli",
-      "status": "giallo",
-      "label": "Italia 90 — svincolo chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-19T00:00:00+01:00",
-          "to": "2026-12-19T06:00:00+01:00"
+          "from": "2027-01-09T00:00:00+01:00",
+          "to": "2027-01-09T06:00:00+01:00"
         }
       ],
       "visto": [
@@ -546,8 +218,8 @@
       "source": "llm",
       "windows": [
         {
-          "from": "2026-12-14T23:00:00+01:00",
-          "to": "2026-12-15T06:00:00+01:00"
+          "from": "2027-01-07T23:00:00+01:00",
+          "to": "2027-01-08T06:00:00+01:00"
         }
       ],
       "visto": [
@@ -562,200 +234,8 @@
       "source": "llm",
       "windows": [
         {
-          "from": "2026-12-15T23:00:00+01:00",
-          "to": "2026-12-16T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "italia-90",
-      "direzione": "capodichino",
-      "status": "giallo",
-      "label": "Italia 90 — svincolo chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-16T23:00:00+01:00",
-          "to": "2026-12-17T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "italia-90",
-      "direzione": "capodichino",
-      "status": "giallo",
-      "label": "Italia 90 — svincolo chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-17T23:00:00+01:00",
-          "to": "2026-12-18T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "italia-90",
-      "direzione": "capodichino",
-      "status": "giallo",
-      "label": "Italia 90 — svincolo chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-19T00:00:00+01:00",
-          "to": "2026-12-19T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "capodichino",
-      "direzione": "pozzuoli",
-      "status": "rosso",
-      "label": "Chiusura tratto \"Capodichino Aeroporto /Doganella\" — uscita obbligatoria Capodichino / Aeroporto",
-      "tratto": {
-        "da": "capodichino",
-        "a": "doganella"
-      },
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-15T00:00:00+01:00",
-          "to": "2026-12-15T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "capodichino",
-      "direzione": "pozzuoli",
-      "status": "rosso",
-      "label": "Chiusura tratto \"Capodichino Aeroporto /Doganella\" — uscita obbligatoria Capodichino / Aeroporto",
-      "tratto": {
-        "da": "capodichino",
-        "a": "doganella"
-      },
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-16T00:00:00+01:00",
-          "to": "2026-12-16T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "capodichino",
-      "direzione": "pozzuoli",
-      "status": "rosso",
-      "label": "Chiusura tratto \"Capodichino Aeroporto /Doganella\" — uscita obbligatoria Capodichino / Aeroporto",
-      "tratto": {
-        "da": "capodichino",
-        "a": "doganella"
-      },
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-17T00:00:00+01:00",
-          "to": "2026-12-17T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "capodichino",
-      "direzione": "pozzuoli",
-      "status": "rosso",
-      "label": "Chiusura tratto \"Capodichino Aeroporto /Doganella\" — uscita obbligatoria Capodichino / Aeroporto",
-      "tratto": {
-        "da": "capodichino",
-        "a": "doganella"
-      },
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-18T00:00:00+01:00",
-          "to": "2026-12-18T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "capodichino",
-      "direzione": "pozzuoli",
-      "status": "giallo",
-      "label": "Capodichino / Aeroporto — ingresso chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-15T00:00:00+01:00",
-          "to": "2026-12-15T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "capodichino",
-      "direzione": "pozzuoli",
-      "status": "giallo",
-      "label": "Capodichino / Aeroporto — ingresso chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-16T00:00:00+01:00",
-          "to": "2026-12-16T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "capodichino",
-      "direzione": "pozzuoli",
-      "status": "giallo",
-      "label": "Capodichino / Aeroporto — ingresso chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-17T00:00:00+01:00",
-          "to": "2026-12-17T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "capodichino",
-      "direzione": "pozzuoli",
-      "status": "giallo",
-      "label": "Capodichino / Aeroporto — ingresso chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-18T00:00:00+01:00",
-          "to": "2026-12-18T06:00:00+01:00"
+          "from": "2027-01-09T00:00:00+01:00",
+          "to": "2027-01-09T06:00:00+01:00"
         }
       ],
       "visto": [
@@ -774,8 +254,8 @@
       "source": "llm",
       "windows": [
         {
-          "from": "2026-12-19T00:00:00+01:00",
-          "to": "2026-12-19T06:00:00+01:00"
+          "from": "2027-01-08T00:00:00+01:00",
+          "to": "2027-01-08T06:00:00+01:00"
         }
       ],
       "visto": [
@@ -783,207 +263,19 @@
       ]
     },
     {
-      "id": "doganella",
-      "direzione": "capodichino",
-      "status": "giallo",
-      "label": "Doganella — ingresso chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-14T23:00:00+01:00",
-          "to": "2026-12-15T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "doganella",
-      "direzione": "capodichino",
-      "status": "giallo",
-      "label": "Doganella — ingresso chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-15T23:00:00+01:00",
-          "to": "2026-12-16T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "doganella",
-      "direzione": "capodichino",
-      "status": "giallo",
-      "label": "Doganella — ingresso chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-16T23:00:00+01:00",
-          "to": "2026-12-17T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "doganella",
-      "direzione": "capodichino",
-      "status": "giallo",
-      "label": "Doganella — ingresso chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-17T23:00:00+01:00",
-          "to": "2026-12-18T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "doganella",
-      "direzione": "capodichino",
-      "status": "giallo",
-      "label": "Doganella — ingresso chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-18T23:00:00+01:00",
-          "to": "2026-12-19T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "vomero-via-cilea",
+      "id": "capodichino",
       "direzione": "pozzuoli",
-      "status": "giallo",
-      "label": "Vomero / Via Cilea — ingresso chiuso",
+      "status": "rosso",
+      "label": "Chiusura tratto \"Capodichino Aeroporto /Secondigliano\" — uscita obbligatoria Capodichino / Aeroporto",
+      "tratto": {
+        "da": "capodichino",
+        "a": "secondigliano"
+      },
       "source": "llm",
       "windows": [
         {
-          "from": "2026-12-15T23:00:00+01:00",
-          "to": "2026-12-16T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "vomero-via-cilea",
-      "direzione": "capodichino",
-      "status": "giallo",
-      "label": "Vomero / Via Cilea — uscita chiusa",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-15T23:00:00+01:00",
-          "to": "2026-12-16T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "arenella",
-      "direzione": "capodichino",
-      "status": "giallo",
-      "label": "Arenella — ingresso chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-14T23:00:00+01:00",
-          "to": "2026-12-15T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "arenella",
-      "direzione": "pozzuoli",
-      "status": "giallo",
-      "label": "Arenella — uscita chiusa",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-15T23:00:00+01:00",
-          "to": "2026-12-16T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "corso-malta",
-      "direzione": "capodichino",
-      "status": "giallo",
-      "label": "Corso Malta — uscita chiusa",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-15T23:00:00+01:00",
-          "to": "2026-12-16T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "capodimonte",
-      "direzione": "capodichino",
-      "status": "giallo",
-      "label": "Capodimonte — ingresso chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-14T23:00:00+01:00",
-          "to": "2026-12-15T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "capodimonte",
-      "direzione": "capodichino",
-      "status": "giallo",
-      "label": "Capodimonte — ingresso chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-16T23:00:00+01:00",
-          "to": "2026-12-17T06:00:00+01:00"
-        }
-      ],
-      "visto": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "capodimonte",
-      "direzione": "capodichino",
-      "status": "giallo",
-      "label": "Capodimonte — ingresso chiuso",
-      "source": "llm",
-      "windows": [
-        {
-          "from": "2026-12-17T23:00:00+01:00",
-          "to": "2026-12-18T06:00:00+01:00"
+          "from": "2027-01-09T00:00:00+01:00",
+          "to": "2027-01-09T06:00:00+01:00"
         }
       ],
       "visto": [
@@ -993,5 +285,5 @@
   ],
   "unparsed": [],
   "urgentNotice": null,
-  "sourceHash": "572ec91852066f49fbd4dd26352057f6d659102b77e2ef0e2239ee273e0afc00"
+  "sourceHash": "8ce141ff4e948109efbf3d827ca37dce306e073942a867eb0b6fef4ba2a2b353"
 }
